@@ -1,5 +1,6 @@
 import Link from 'next/link';
-
+import { Card , CardContent, CardHeader, CardTitle, CardDescription} from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
 // 这是一个服务端组件 (Server Component)
 // 注意：这里不需要 'use client'，因为它在服务器端运行
 
